@@ -14,7 +14,7 @@ const handleSearch = () => {
   searchTerm.timeout = setTimeout(async () => {
     if (searchTerm.query !== '') {
       const res = await fetch(
-        `http://api.weatherapi.com/v1/search.json?key=92622a865e0948e892e00931260712&q=${searchTerm.query}`,
+        `https://api.weatherapi.com/v1/search.json?key=92622a865e0948e892e00931260712&q=${searchTerm.query}`,
       )
 
       const data = await res.json()
@@ -27,7 +27,7 @@ const handleSearch = () => {
 
 const getWeather = async (id) => {
   const res = await fetch(
-    `http://api.weatherapi.com/v1/forecast.json?key=92622a865e0948e892e00931260712&q=id:${id}&days=3&aqi=no&alerts=no`,
+    `https://api.weatherapi.com/v1/forecast.json?key=92622a865e0948e892e00931260712&q=id:${id}&days=3&aqi=no&alerts=no`,
   )
 
   const data = await res.json()
